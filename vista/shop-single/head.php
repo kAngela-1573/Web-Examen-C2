@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Zay Shop - Product Detail Page</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="apple-touch-icon" href="vista/img/apple-icon.png">
+    <link rel="shortcut icon" type="image/x-icon" href="vista/img/favicon.ico">
+
+    <link rel="stylesheet" href="vista/css/bootstrap.min.css">
+    <link rel="stylesheet" href="vista/css/templatemo.css">
+    <link rel="stylesheet" href="vista/css/custom.css">
+
+    <!-- Load fonts style after rendering the layout styles -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;700;900&display=swap">
+    <link rel="stylesheet" href="vista/css/fontawesome.min.css">
+
+    <!-- Slick -->
+    <link rel="stylesheet" type="text/css" href="vista/css/slick.min.css">
+    <link rel="stylesheet" type="text/css" href="vista/css/slick-theme.css">
+<!--
+    
+TemplateMo 559 Zay Shop
+
+https://templatemo.com/tm-559-zay-shop
+
+-->
+</head>
